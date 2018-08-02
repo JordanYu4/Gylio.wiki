@@ -4,5 +4,5 @@
 * Lists & Cards
 * Sharing Boards
 * Comments and Due Dates
-* Bonus: Board Settings
-* Bonus: Hotkeys
+* **Bonus**: Board Settings
+* **Bonus**: Hotkeys
