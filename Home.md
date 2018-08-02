@@ -2,7 +2,7 @@ Welcome to the TrelloClone wiki!
 
 Title pending
 
-#TrelloClone proposal 
+# TrelloClone proposal 
 
 [TrelloClone heroku]() (link not yet operational)
 
