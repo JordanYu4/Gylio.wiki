@@ -1,6 +1,6 @@
 # Schema WIP
 
-### Users:
+# Users:
 | **column name**   | **data type**    | **details**                       |
 |--------------------------------------------------------------------------|
 | id                | integer          | not null, primary key, indexed    |
