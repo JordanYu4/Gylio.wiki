@@ -1,6 +1,4 @@
-Welcome to the TrelloClone wiki!
-
-Title pending
+Welcome to the TrelloClone wiki! (title pending)
 
 # TrelloClone proposal 
 
