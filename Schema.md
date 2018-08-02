@@ -1,6 +1,6 @@
 ### Users:
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | username         | string          | not null
@@ -10,7 +10,7 @@
 
 ### Boards
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         |     |
 | title            | string          |     |
@@ -19,7 +19,7 @@
 
 ### Lists
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | title            | string          | not null                          |
@@ -28,7 +28,7 @@
 
 ### Cards
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | title            | string          | not null
@@ -38,7 +38,7 @@
 
 ### Comments
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | body             | text            | not null
@@ -47,7 +47,7 @@
 
 ### Tags
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | title            | string          | not null
@@ -55,7 +55,7 @@
 
 ### Taggings
 
-|**column name**   |**data type**    |**details**                        |
+|**Column name**   |**Data type**    |**Details**                        |
 |------------------|-----------------|-----------------------------------|
 | id               | integer         | not null, primary key, indexed    |
 | card_id          | integer         | not null
