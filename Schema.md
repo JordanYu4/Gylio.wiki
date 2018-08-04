@@ -50,7 +50,8 @@
 * Each card `has_many` comments
 
 
-## ** Card components **
+
+## **Card components**
 
 ### Comments
 
