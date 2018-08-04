@@ -12,7 +12,8 @@
 | `updated_at`     | datetime        | not null
 
 
-## ** Board Components **
+
+## **Board Components**
 
 ### Boards
 
