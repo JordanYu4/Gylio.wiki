@@ -11,7 +11,7 @@
 | `created_at`     | datetime        | not null
 | `updated_at`     | datetime        | not null
 
-***
+
 ## ** Board Components **
 
 ### Boards
@@ -48,10 +48,8 @@
 
 * Each card `has_many` comments
 
-***
-## ** Card components **
-***
 
+## ** Card components **
 
 ### Comments
 
