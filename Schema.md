@@ -11,6 +11,9 @@
 | `created_at`     | datetime        | not null
 | `updated_at`     | datetime        | not null
 
+***
+## ** Board Components **
+***
 
 ### Boards
 
@@ -20,10 +23,10 @@
 | `title`          | string          | not null, indexed
 | `admin_id`       | integer         | not null,
 
-admin_id references users
-unique index for each user's boards (no repeat boards for user)
-each board has_many members
-each board belongs_to an admin
+* `admin_id` references users
+* Unique index for each user's boards (no repeat boards for user)
+* Each board `has_many` members
+* Each board `belongs_to` an admin
 
 ### Lists
 
@@ -33,7 +36,7 @@ each board belongs_to an admin
 | `title`          | string          | not null                          |
 | `board_id` (?)   | integer         | not null
 
-each list has many cards
+* Each list `has_many` cards
 
 ### Cards
 
@@ -44,7 +47,12 @@ each list has many cards
 | `description`    | text            | not null
 | `taggings`       | integer (?)     |
 
-each card has many comments
+* Each card `has_many` comments
+
+***
+## ** Card components **
+***
+
 
 ### Comments
 
