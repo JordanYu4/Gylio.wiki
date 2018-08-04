@@ -2,7 +2,7 @@ Welcome to the TrelloClone wiki! (title pending)
 
 # TrelloClone proposal 
 
-[TrelloClone heroku]() (link not yet operational)
+[TrelloClone heroku]() (app under construction)
 
 + [MVP list](mvp-list)
 + [Schema](schema) 
