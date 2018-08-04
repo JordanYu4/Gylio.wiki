@@ -13,7 +13,6 @@
 
 ***
 ## ** Board Components **
-***
 
 ### Boards
 
