@@ -30,3 +30,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
         * `CardShow`
         * `CardForm`
     * `ListForm`
+* `/cards/:cardId`
+  * `CardShow`
+    * `CardHeader`
+    * `CardSidebar`
+    * `CardBody`
+      * `CardAttributes`
+      * `DescriptionForm`
+      * `CommentForm`
+      * `CardComments`
