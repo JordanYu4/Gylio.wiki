@@ -15,8 +15,8 @@
 * Index on `:session_token, unique: true`
 * Each user `has_many :card_memberships`
 * Each user `has_many :cards` through `card_memberships`
-* Each user `has_many :administrations`
-* Each user `has_many :board_admins` through `administrations`
+* Each user `has_many :board_memberships`
+* Each user `has_many :boards` through `board_memberships`
 
 ### `card_memberships`
 
@@ -52,14 +52,14 @@
 
 ### `boards`
 
-|**Column name**   |**Data type**    |**Details**                        
-|------------------|:----------------|:----------------------------------
-| `id`             | integer         | not null, primary key
-| `title`          | string          | not null, indexed
-| `img_url`        | string          |
-| `background`     | string          |
-| `created_at`     | datetime        | not null
-| `updated_at`     | datetime        | not null
+|**Column name**    |**Data type**    |**Details**                        
+|-------------------|:----------------|:----------------------------------
+| `id`              | integer         | not null, primary key
+| `title`           | string          | not null, indexed
+| `img_url`         | string          |
+| `background_color`| string          |
+| `created_at`      | datetime        | not null
+| `updated_at`      | datetime        | not null
 
 * Each board `has_many :memberships`
 * Each board `has_many :members` through `board_memberships`
@@ -84,6 +84,7 @@
 |------------------|:----------------|:----------------------------------|
 | `id`             | integer         | not null, primary key, indexed    |
 | `title`          | string          | not null
+| `board_id`       | integer         | not null
 | `list_id`        | integer         | not null, indexed
 | `description`    | text            | not null
 | `due_date`       | datetime        | indexed
