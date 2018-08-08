@@ -1,4 +1,4 @@
-# TrelloClone MVP List
+# Mise MVP List
 
 [insert working title here], a Trello clone, is a project management application that enables users to increase productivity by visualizing project workflow and task delegation.
 
