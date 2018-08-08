@@ -35,5 +35,6 @@
 **7. Production README (08/16/2018, 0.5 days)**
 ***
 * **Bonus**: drag and drop cards
+* **Bonus**: card labels
 * **Bonus**: board settings
 * **Bonus**: hotkeys
