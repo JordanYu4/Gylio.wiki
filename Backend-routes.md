@@ -41,6 +41,5 @@
 #### `labels`
 
 * `GET /api/labels` - returns all labels for current board
-* `POST /api/labels` - creates a label
 * `PATCH /api/labels/:id` - edits a label
 * `DELETE /api/labels/:id` - removes a label
