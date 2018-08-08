@@ -1,8 +1,8 @@
-Welcome to the TrelloClone wiki! (title pending)
+Welcome to the Mise wiki! 
 
-# TrelloClone proposal 
+# Mise proposal 
 
-[TrelloClone heroku]() (app under construction)
+[Mise heroku]() (app under construction)
 
 + [MVP list](mvp-list)
 + [Schema](schema) 
