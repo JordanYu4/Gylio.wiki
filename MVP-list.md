@@ -36,5 +36,7 @@
 ***
 * **Bonus**: drag and drop cards
 * **Bonus**: card labels
+* **Bonus**: board admin members
 * **Bonus**: board settings
+* **Bonus**: board background images
 * **Bonus**: hotkeys
