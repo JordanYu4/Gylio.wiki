@@ -87,12 +87,13 @@
 | `id`             | integer         | not null, primary key, indexed    |
 | `title`          | string          | not null
 | `list_id`        | integer         | not null, indexed
-| `description`    | text            | not null
+| `description`    | text            | 
 | `due_date`       | datetime        | indexed
 | `created_at`     | datetime        | not null
 | `updated_at`     | datetime        | not null
 
-* Index on 'list_id'
+* Index on `list_id`
+* Index on `due_date`
 * `list_id` references `lists`
 * Each card `has_many` comments
 * Each card `has_many :labelings`
