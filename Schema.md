@@ -31,6 +31,7 @@
 * `member_id` references `users`
 * `card_id` references `cards`
 * Index on `[:member_id, :card_id], unique: true`
+* Index on `:card_id`
 
 ### `board_memberships`
 
@@ -46,6 +47,7 @@
 * `member_id` references `users`
 * `board_id` references `boards`
 * Index on `[:member_id, :board_id], unique: true`
+* Index on `:board_id`
 
 
 ## **Board Components**
