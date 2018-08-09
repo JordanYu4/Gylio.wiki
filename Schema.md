@@ -63,7 +63,7 @@
 
 * Index on `title`
 * `author_id` references `users`
-* Each board `has_many :memberships`
+* Each board `has_many :board_memberships`
 * Each board `has_many :members` through `board_memberships`
 
 ### `lists`
