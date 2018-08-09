@@ -78,7 +78,7 @@
 
 * Index on `board_id`
 * `board_id` references `boards`
-* Each list `has_many` cards
+* Each list `has_many :cards`
 
 ### `cards`
 
