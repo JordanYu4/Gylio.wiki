@@ -118,7 +118,7 @@
 |**Column name**   |**Data type**    |**Details**                        
 |------------------|:----------------|:----------------------------------
 | `id`             | integer         | not null, primary key   
-| `description`    | string          | not null
+| `title`          | string          | not null
 | `color`          | string          | not null
 | `created_at`     | datetime        | not null
 | `updated_at`     | datetime        | not null
