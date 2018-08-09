@@ -124,12 +124,15 @@
 
 |**Column name**   |**Data type**    |**Details**                        
 |------------------|:----------------|:----------------------------------
-| `id`             | integer         | not null, primary key   
-| `title`          | string          | not null
+| `id`             | integer         | not null, primary key
+| `board_id`       | integer         | not null, indexed 
+| `title`          | string          | 
 | `color`          | string          | not null
 | `created_at`     | datetime        | not null
 | `updated_at`     | datetime        | not null
 
+* `board_id` references `boards`
+* Index on `board_id`
 * Each label `has_many :labelings`
 * Each label `has_many :cards` through `labelings`
 
