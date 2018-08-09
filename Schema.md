@@ -11,6 +11,7 @@
 | `updated_at`     | datetime        | not null
 
 * Index on `:username, unique: true`
+* Index on `:email, unique: true`
 * Index on `:session_token, unique: true`
 * Each user `has_many :card_memberships`
 * Each user `has_many :cards` through `card_memberships`
