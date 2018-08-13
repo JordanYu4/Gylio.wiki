@@ -2,7 +2,7 @@ Welcome to the Mise wiki!
 
 # Mise proposal 
 
-[Mise heroku]() (app under construction)
+[Mise heroku](mise-prep.herokuapp.com) (app under construction)
 
 + [MVP list](mvp-list)
 + [Schema](schema) 
