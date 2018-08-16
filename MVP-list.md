@@ -1,6 +1,6 @@
-# Mise MVP List
+# Gylio MVP List
 
-[insert working title here], a Trello clone, is a project management application that enables users to increase productivity by visualizing project workflow and task delegation.
+Gylio, a Trello clone, is a project management application that enables users to increase productivity by visualizing project workflow and task delegation.
 
 **1. Hosting on Heroku (08/07/2018)**
 
