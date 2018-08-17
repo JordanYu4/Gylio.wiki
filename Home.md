@@ -1,8 +1,8 @@
-Welcome to the Mise wiki! 
+Welcome to the Gylio wiki! 
 
-# Mise proposal 
+# Gylio proposal 
 
-[Mise heroku](https://mise-prep.herokuapp.com/) (app under construction)
+[Gylio heroku](https://gylio.herokuapp.com/) 
 
 + [MVP list](mvp-list)
 + [Schema](schema) 
